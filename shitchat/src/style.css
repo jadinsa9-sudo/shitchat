@@ -21,3 +21,9 @@
 {
   opacity: 0.5;
 }
+
+div{
+  height : 30%;
+  background-color : #2917ce;
+  border : 1px solid #ffffff;
+}
