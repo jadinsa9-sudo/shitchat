@@ -6,10 +6,6 @@ const port = 3000;
 
 app.use(express.static(path.join(import.meta.dirname, 'public')));
 
-app.get('/', (req, res) => {
-  res.sendFile(path.join(import.meta.dirname, 'public', 'index.html'));
-});
-
 app.listen(port, () => {
   console.log(`Listening on http://localhost:${port}`);
 });
