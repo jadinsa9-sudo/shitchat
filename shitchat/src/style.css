@@ -1,29 +1,34 @@
+* {
+  margin : 0;
+  padding : 0;
+  box-sizing : border-box;
+}
+
 .chatBox {
   width : 100dvw;
   height : 100dvh;
   display : grid;
   grid-template-columns : 1fr 2fr 1fr;
   background-color : #000000;
+  overflow-x: hidden;
+  overflow-y: hidden;
 }
 
 /* .chatBox:hover
 {
   opacity: 0.1;
 } */
+
 .chatObject
 {
   display : grid;
   width : 100%;
   height : 100%;
   border : 1px solid #ffffff;
+  background-color : #ff0000;
 }
+
 .chatObject:hover
 {
   opacity: 0.5;
-}
-
-div{
-  height : 30%;
-  background-color : #2917ce;
-  border : 1px solid #ffffff;
 }
