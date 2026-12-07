@@ -51,18 +51,28 @@
 }
 
 .chatBox {
-  width : 100%;
-  height : 100%;
+  width : 100dvw;
+  height : 100dvh;
   display : grid;
-  background-color : #ffffff;
-  grid-template-rows : 1fr 50px;
+  grid-template-columns : 1fr 2fr 1fr;
+  background-color : #000000;
 }
 
-.chatBox:hover
+/* .chatBox:hover
 {
   opacity: 0.1;
+} */
+.chatObject
+{
+  display : grid;
+  width : 100%;
+  height : 100%;
+  border : 1px solid #ffffff;
 }
-
+.chatObject:hover
+{
+  opacity: 0.5;
+}
 
 
 
