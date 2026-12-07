@@ -14,12 +14,24 @@
   overflow-y: hidden;
 }
 
-.chat
+.chatBox
+{
+  grid-row: 2;
+  width : 100%;
+  max-width : 600px;
+  height : 3rem;
+  border : 2.5px solid #ffffff;
+  border-radius : 25px;
+  background-color : #00ff00;
+  padding : 1rem;
+
+}
+
+.chatBox-column
 {
   display : grid;
-  
-  border : 1px solid #ffffff;
-  background-color : #00ff00;
+  grid-template-rows : 1fr auto;
+  padding: 0 1rem 1rem;
 }
 
 .object
@@ -33,5 +45,5 @@
 
 .object:hover
 {
-  opacity: 0.5;
+  background-color: rgba(255, 0, 0, 0.201);
 }
