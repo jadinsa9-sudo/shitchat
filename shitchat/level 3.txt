@@ -1,0 +1,1 @@
+Made to able to know what ShitChat folder we are in
