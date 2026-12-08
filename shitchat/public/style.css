@@ -4,6 +4,14 @@
   box-sizing : border-box;
 }
 
+.logo
+{
+  font-family : 'Courier New', Courier, monospace;
+  font-size : 2rem;
+  padding : 1rem;
+  text-shadow : 0px 0px 10px #00ff00;
+}
+
 .box {
   display : grid;
   width : 100dvw;
