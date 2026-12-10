@@ -3,7 +3,7 @@ import path from 'node:path';
 
 const app = express();
 const port = 3000;
-const messageLimit = 5;
+const messageLimit = 50;
 let messages = [];
 
 app.use(express.static(path.join(import.meta.dirname, 'public')));

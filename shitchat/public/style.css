@@ -14,7 +14,7 @@
   font-family : 'Courier New', Courier, monospace;
   font-size : 2rem;
   padding : 1rem;
-  text-shadow : 0px 0px 10px #00ff00;
+  text-shadow : 0px 0px 10px #4800ff;
 }
 
 .box {
@@ -33,10 +33,14 @@
   grid-template-rows : 1fr auto;
   height : 100%;
   width : 100%;
-  background-color : #4c00ff;
+  max-height: 580px;
+  background-color : hsl(273, 74%, 76%);
   border : 2.5px solid #ffffff;
   border-radius : 25px;
   padding : 1rem;
+  overflow-y: scroll;
+  /* overflow: hidden; */
+  gap : 1rem;
 }
 
 .chatBox
@@ -47,8 +51,9 @@
   height : 3rem;
   border : 2.5px solid #ffffff;
   border-radius : 25px;
-  background-color : #00ff00;
+  background-color : hsl(286, 68%, 82%);
   padding : 1rem;
+
 
 }
 
@@ -65,7 +70,7 @@
   width : 100%;
   height : 100%;
   border : 1px solid #ffffff;
-  background-color : #ff00f2;
+  background-color : hsl(260, 44%, 74%);
   border-radius : 25px;
   padding : 1rem;
 }
@@ -76,13 +81,13 @@
   width : 100%;
   height : 100%;
   border : 1px solid #ffffff;
-  background-color : #ff0000;
+  background-color : hsl(280, 43%, 76%);
 }
 
-.object:hover
+/* .object:hover
 {
   background-color: rgba(255, 0, 0, 0.201);
-}
+} */
 
 #submit-button
 {
