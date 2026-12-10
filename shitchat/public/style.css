@@ -36,6 +36,7 @@
   background-color : #4c00ff;
   border : 2.5px solid #ffffff;
   border-radius : 25px;
+  padding : 1rem;
 }
 
 .chatBox
@@ -66,6 +67,7 @@
   border : 1px solid #ffffff;
   background-color : #ff00f2;
   border-radius : 25px;
+  padding : 1rem;
 }
 
 .object
