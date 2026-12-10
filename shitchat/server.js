@@ -13,6 +13,10 @@ app.post('/', (req, res) => {
   console.log(req.body)
   messages.push(req.body)
   res.redirect('/');
+
+    if (messages.length > messageLimit) {
+    messages.shift();
+  }
 });
 
 app.get('/messages', (req, res) => {
