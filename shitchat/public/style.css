@@ -65,6 +65,7 @@
   height : 100%;
   border : 1px solid #ffffff;
   background-color : #ff00f2;
+  border-radius : 25px;
 }
 
 .object
