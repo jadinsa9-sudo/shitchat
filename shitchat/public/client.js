@@ -5,9 +5,9 @@ console.log('all messages:', messages);
 const chat = document.querySelector('.chat')
 
 for (const message of messages) {
-  console.log(message.text);
+  console.log(message.message.text, "client");
   const newMessage = document.createElement('article')
-  newMessage.textContent = message.text
+  newMessage.textContent = message.username + ' - ' + message.message.text;
   newMessage.classList.add('message')
   chat.appendChild(newMessage)
 }
