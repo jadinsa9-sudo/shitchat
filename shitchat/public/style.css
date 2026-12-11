@@ -29,8 +29,9 @@
 
 .chat
 {
-  display : grid;
-  grid-template-rows : 1fr auto;
+  display : flex;
+  flex-flow : column nowrap;
+  /* grid-template-rows : auto; */
   height : 100%;
   width : 100%;
   max-height: 580px;
@@ -52,8 +53,6 @@
   border-radius : 25px;
   background-color : hsl(286, 68%, 82%);
   padding : 1rem;
-
-
 }
 
 .chatBox-column
